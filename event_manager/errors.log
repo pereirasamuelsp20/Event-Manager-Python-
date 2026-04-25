@@ -1,0 +1,15 @@
+2026-04-25 21:11:27,358 [INFO] event_manager.storage.file_handler: events.json not found — starting with empty data.
+2026-04-25 21:11:27,358 [INFO] event_manager.services.event_service: Loaded 0 events.
+2026-04-25 21:11:27,358 [INFO] event_manager.storage.file_handler: bookings.json not found — starting with empty data.
+2026-04-25 21:11:27,358 [INFO] event_manager.storage.file_handler: waitlist.json not found — starting with empty data.
+2026-04-25 21:11:27,358 [INFO] event_manager.services.booking_service: Loaded 0 bookings, 0 waitlisted.
+2026-04-25 21:11:27,358 [INFO] event_manager.storage.file_handler: users.json not found — starting with empty data.
+2026-04-25 21:11:27,358 [INFO] event_manager.cli.user_menu: Loaded 0 users.
+2026-04-25 21:11:27,359 [INFO] event_manager.cli.user_menu: Default admin user created.
+2026-04-25 21:11:27,359 [INFO] __main__: Application starting...
+2026-04-25 21:11:27,359 [INFO] __main__: SMTP not configured — email alerts disabled. Set SMTP_EMAIL and SMTP_PASSWORD in .env to enable.
+2026-04-25 21:17:07,478 [INFO] event_manager.services.event_service: Created event: BFA3E9AB — Stand Up Comedy
+2026-04-25 21:18:46,842 [INFO] event_manager.services.booking_service: Cancelled 0 bookings for event BFA3E9AB
+2026-04-25 21:18:46,843 [INFO] event_manager.services.event_service: Deleted event: BFA3E9AB
+2026-04-25 21:18:57,545 [INFO] event_manager.services.alert_service: Reminder scheduler stopped.
+2026-04-25 21:18:57,546 [INFO] __main__: Application shutdown.
